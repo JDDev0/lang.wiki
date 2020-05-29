@@ -1,3 +1,4 @@
 The lang programming language makes simple translation files to real programs.
 # Getting started with Lang
-You can find the general language description in the [Lang.java](https://github.com/JDDev0/TheLangProgrammingLanguage/blob/master/src/me/jddev0/module/io/Lang.java) file in the JavaDocs comment. You can also find an example program with explanations right here: [test.lang](https://github.com/JDDev0/TheLangProgrammingLanguage/blob/master/assets/test.lang).
+You can find the general language description in the [Lang.java](https://github.com/JDDev0/TheLangProgrammingLanguage/blob/master/src/me/jddev0/module/io/Lang.java) file in the JavaDocs comment.
+You can also find an example program with explanations right here: [test.lang](https://github.com/JDDev0/TheLangProgrammingLanguage/blob/master/assets/test.lang).
